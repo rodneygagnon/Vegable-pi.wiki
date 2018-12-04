@@ -7,10 +7,10 @@
 1. Use [Etcher](https://www.balena.io/etcher/) to flash the image onto the Micro SD card
 1. Setup WiFi for your network by creating a file at the root of the MicroSD file called wpa_supplicant.conf with the following:
 
-> country=US
-> ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev update_config=1
-> network={
->       ssid="YourNetworkSSID"
->        psk="Your Network's Passphrase"
->        key_mgmt=WPA-PSK
->     } 
+country=US
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev update_config=1
+network={
+    ssid="YourNetworkSSID"
+    psk="Your Network's Passphrase"
+    key_mgmt=WPA-PSK
+} 
