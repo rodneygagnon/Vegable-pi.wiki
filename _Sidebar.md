@@ -3,4 +3,4 @@
 1. [Irrigation / Fertilization](https://github.com/rodneygagnon/Vegable-pi/wiki/Irrigation---Fertilization)
 ## Software
 1. [RaspberryPi Installation](https://github.com/rodneygagnon/Vegable-pi/wiki/RaspberryPi-Installation)
-1. [VegablePi Installation](https://github.com/rodneygagnon/Vegable-pi/wiki/Dev-Notebook)
+1. [VegablePi Installation](https://github.com/rodneygagnon/Vegable-pi/wiki/VegablePi-Installation)
