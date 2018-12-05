@@ -20,3 +20,4 @@
 1. Install and configure Docker as non-root user
     1. `curl -fsSL get.docker.com -o get-docker.sh && sh get-docker.sh`
     1. `sudo usermod -aG docker pi` _(Must log out and back in for setting to take effect)_
+1. Install docker-compose: `sudo apt-get install docker-compose`
