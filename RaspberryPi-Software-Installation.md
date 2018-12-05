@@ -17,3 +17,5 @@
 ## Services Installation
 1. Update packages: `sudo apt-get update` && `sudo apt-get upgrade`
 1. Install Netatalk to share files with MacOS: `sudo apt-get netatalk`
+1. Install and configure Docker
+    1. `curl -fsSL get.docker.com -o get-docker.sh && sh get-docker.sh`
