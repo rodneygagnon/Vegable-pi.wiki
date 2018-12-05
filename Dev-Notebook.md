@@ -5,7 +5,7 @@
 `sudo apt-get install git`
 ### Clone the repo on a dev rpi
 `https://github.com/rodneygagnon/Vegable-pi.git`
-### Configure service
+### Configure service _(./config)_
 ```
 mv sample-config.js config.js
 mv sample-server.cert server.cert
