@@ -9,7 +9,7 @@
 1. Setup WiFi for your network by creating a file at the root of the MicroSD card called _wpa_supplicant.conf_ with the following:
 ```
 country=US
-ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev update_config=1
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 network={
     ssid="YourNetworkSSID"
     psk="Your Network's Passphrase"
