@@ -17,13 +17,13 @@ openssl rsa -in keytmp.pem -out key.pem
 rm keytmp.pem sample-server.cert sample-server.key
 ```
 
-## Docker notes
-### Build VegablePi image and run it
+# Docker notes
+## Build VegablePi image and run it
 ```
 docker-compose build
 docker-compose up
 ```
-### Shutdown VegablePi image
+## Shutdown VegablePi image
 ```
 docker-compose down
 ```
