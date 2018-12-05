@@ -8,6 +8,8 @@
 
 ## Docker notes
 ### Build, run and shutdown images
-`docker-compose build`
-`docker-compose run`
-`docker-compose down`
+```
+docker-compose build
+docker-compose run
+docker-compose down
+```
