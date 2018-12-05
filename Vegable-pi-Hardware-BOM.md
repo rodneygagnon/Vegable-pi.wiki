@@ -8,3 +8,6 @@
 ## Power
 * [24VAC power adapter (110~120V input)](https://opensprinkler.com/product/transformer/)
 * [5V 2.5A Switching Power Supply with 20AWG MicroUSB Cable](https://www.adafruit.com/product/1995) _(Needed for RaspberryPi 3 and Raspberry Pi 3 must be powered on before OpenSprinkler)_
+
+## Irrigation / Fertilization
+* _Components TBD_
