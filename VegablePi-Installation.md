@@ -1,9 +1,10 @@
-# Git notes
+# Get the code
 ## Install git
 `sudo apt-get install git`
 ## Clone the repo on a dev rpi
 `https://github.com/rodneygagnon/Vegable-pi.git`
-## Configure service
+
+# Configure the service
 ### Set default user and get/set api keys
 1. Get MapBox Access Token for GeoLocation [HERE](https://www.mapbox.com)
 1. Get DarkSky API Key for weather [HERE](https://darksky.net/dev)
@@ -17,7 +18,7 @@ openssl rsa -in keytmp.pem -out key.pem
 rm keytmp.pem sample-server.cert sample-server.key
 ```
 
-# Docker notes
+# Run the service
 ## Build VegablePi image and run it
 ```
 docker-compose build
