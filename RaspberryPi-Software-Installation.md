@@ -5,9 +5,12 @@
 1. Download Raspbian Stretch Lite from the location above. _(We are currently using Version: November 2018, Release date: 2018-11-13, Kernel Version: 4.14)_
 1. Use Disk Utility to reformat 64gb and higher Micro SD cards to MSDOS FAT32
 1. Use [Etcher](https://www.balena.io/etcher/) to flash the image onto the Micro SD card
-1. Connect the RaspberryPi to a monitor and keyboard.
-1. 1. Login using default username and password _(user:pi, password:raspberry)_
-1. 1. Change default password
-1. 1. Set hostname
-1. 1. Enable ssh
-1. 1. Setup WiFi
+1. Connect the RaspberryPi to a monitor and keyboard and login using default username and password _(user:pi, password:raspberry)_
+1. run `raspi-config` to
+    1. change default password
+    1. set hostname
+    1. enable ssh
+    1. setup WiFi
+
+`NOTE: Enabling ssh and setting up WiFi can also be done by creating the ssh and wpa_supplicant.conf files on the Micro SD`
+
