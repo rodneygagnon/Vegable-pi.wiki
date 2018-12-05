@@ -18,9 +18,12 @@ rm keytmp.pem sample-server.cert sample-server.key
 ```
 
 ## Docker notes
-### Build, run and shutdown images
+### Build VegablePi image and run it
 ```
 docker-compose build
 docker-compose up
+```
+### Shutdown VegablePi image
+```
 docker-compose down
 ```
