@@ -1,4 +1,4 @@
-# Github notes
+# Git notes
 ## Install git
 `sudo apt-get install git`
 ## Clone the repo on a dev rpi
