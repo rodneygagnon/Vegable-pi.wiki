@@ -5,6 +5,15 @@
 `sudo apt-get install git`
 ### Clone the repo on a dev rpi
 `https://github.com/rodneygagnon/Vegable-pi.git`
+### Configure service
+```
+mv sample-config.js config.js
+mv sample-server.cert server.cert
+mv sample-server.key server.key
+```
+```
+Edit files to reflect config
+```
 
 ## Docker notes
 ### Build, run and shutdown images
