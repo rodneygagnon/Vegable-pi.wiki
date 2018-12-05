@@ -1,8 +1,9 @@
 # Get the code
-## Install git
-`sudo apt-get install git`
-## Clone the repo on a dev rpi
-`https://github.com/rodneygagnon/Vegable-pi.git`
+## Install git and clone the repo
+```
+sudo apt-get install git
+https://github.com/rodneygagnon/Vegable-pi.git
+```
 
 # Configure the service
 ### Set default user and get/set api keys
