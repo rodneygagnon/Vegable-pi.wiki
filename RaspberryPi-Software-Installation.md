@@ -12,7 +12,19 @@
     1. enable ssh
     1. setup WiFi
 
-`NOTE: Enabling ssh and setting up WiFi can also be done by creating the ssh and wpa_supplicant.conf files on the Micro SD`
+```
+NOTE: Enabling ssh and setting up WiFi can also be done by creating the ssh and wpa_supplicant.conf files on the Micro SD.
+wpa_supplicant.conf should contain:`
+
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=US
+    
+network={
+    ssid="<YOUR WIFI NETWORK>"
+    psk="<YOUR PASSPHRASE>"
+}
+```
 
 ## Services Installation
 1. Update packages: `sudo apt-get update` && `sudo apt-get upgrade`
