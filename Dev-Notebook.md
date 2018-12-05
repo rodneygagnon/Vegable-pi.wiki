@@ -10,6 +10,6 @@
 ### Build, run and shutdown images
 ```
 docker-compose build
-docker-compose run
+docker-compose up
 docker-compose down
 ```
