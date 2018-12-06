@@ -15,7 +15,7 @@ git clone https://github.com/rodneygagnon/Vegable-pi.git
 ```
 cd ./config
 openssl req -x509 -newkey rsa:2048 -keyout keytmp.pem -out server.cert -days 365
-openssl rsa -in keytmp.pem -out key.pem
+openssl rsa -in keytmp.pem -out server.key
 rm keytmp.pem sample-server.cert sample-server.key
 ```
 
