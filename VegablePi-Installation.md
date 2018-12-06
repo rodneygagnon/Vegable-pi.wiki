@@ -2,7 +2,7 @@
 ## Install git and clone the repo
 ```
 sudo apt-get install git
-https://github.com/rodneygagnon/Vegable-pi.git
+git clone https://github.com/rodneygagnon/Vegable-pi.git
 ```
 
 # Configure the service
