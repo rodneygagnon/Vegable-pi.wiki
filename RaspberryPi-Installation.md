@@ -9,7 +9,7 @@
 1. run `raspi-config` to
     1. change default password
     1. set hostname
-    1. Set timezone
+    1. set timezone
     1. enable ssh
     1. setup WiFi
 
