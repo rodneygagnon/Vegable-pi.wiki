@@ -20,6 +20,14 @@ openssl rsa -in keytmp.pem -out server.key
 rm keytmp.pem sample-server.cert sample-server.key
 ```
 
+# Test the service
+## Build VegablePi test image and run it
+```
+docker-compose -f docker-compose-test.yml build
+docker-compose -f docker-compose-test.yml up
+docker-compose down
+```
+
 # Run the service
 ## Build VegablePi image and run it
 ```
