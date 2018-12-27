@@ -22,6 +22,7 @@ rm keytmp.pem sample-server.cert sample-server.key
 
 # Test the service
 ## Build VegablePi test image and run it
+All tests should succeed. Note: Tests are just rudimentary and for sanity checking at this time.
 ```
 docker-compose -f docker-compose-test.yml build
 docker-compose -f docker-compose-test.yml up
