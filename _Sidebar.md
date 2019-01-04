@@ -5,3 +5,4 @@
 1. [RaspberryPi Installation](https://github.com/rodneygagnon/Vegable-pi/wiki/RaspberryPi-Installation)
 1. [VegablePi Installation](https://github.com/rodneygagnon/Vegable-pi/wiki/VegablePi-Installation)
 ## Development
+1. [Misc Notes](https://github.com/rodneygagnon/Vegable-pi/wiki/Misc-Notes)
