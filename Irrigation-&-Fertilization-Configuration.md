@@ -1,4 +1,4 @@
-## TBD
+## Zone Assignments
 
 * Master (Zone 1)
 * Fertilizer (Zone 2)
