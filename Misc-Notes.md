@@ -3,7 +3,7 @@
 Because we are running in a docker container, the code can be developed and tested on a Mac.
 1. Install Docker for Mac [Instructions can be found here](https://docs.docker.com/docker-for-mac/install/)
 
-`The instructions below are identical to running on an actual rPi with the exception of the docker files.`
+`The instructions below are very similar to running on an actual rPi with the exception of the docker files.`
 
 # Test the service
 ## Build VegablePi test image and run it
@@ -19,8 +19,10 @@ docker-compose down
 # Run the service
 ## Build VegablePi image and run it
 ```
-docker-compose -f dc-mac.yml build {-d} ...include -d for detached mode
-docker-compose -f dc-mac.yml up
+docker-compose -f dc-mac.yml build
+docker-compose -f dc-mac.yml up {-d}
+
+  ...include -d for detached mode
 ```
 ## Shutdown VegablePi image
 ```
