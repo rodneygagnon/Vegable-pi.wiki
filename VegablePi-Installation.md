@@ -26,18 +26,18 @@ All tests should succeed.
 
 _Please note, tests are just rudimentary and for sanity checking at this time. They will be expanded to more fully guarantee that the service will operate as expected before installing a unit into a production environment._
 ```
-docker-compose -f docker-compose-test.yml build
-docker-compose -f docker-compose-test.yml up
+docker-compose -f dc-pi-test.yml build
+docker-compose -f dc-pi-test.yml up
 docker-compose down
 ```
 
 # Run the service
 ## Build VegablePi image and run it
 ```
-docker-compose build
-docker-compose up
+docker-compose -f dc-pi.yml build
+docker-compose -f dc-pi.yml up
 ```
 ## Shutdown VegablePi image
 ```
-docker-compose down
+docker-compose -f dc-pi.yml down
 ```
