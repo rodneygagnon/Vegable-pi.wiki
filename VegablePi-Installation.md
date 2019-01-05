@@ -32,10 +32,9 @@ docker-compose down
 ```
 
 # Run the service
-## Build VegablePi image and run it.
+## Download and run the latest VegablePi image from docker hub.
 ```
-docker-compose -f dc-pi.yml build {-d} ...include -d for detached mode
-docker-compose -f dc-pi.yml up
+docker-compose -f dc-pi.yml up {-d} ...include -d for detached mode
 ```
 ## Shutdown VegablePi image
 ```
