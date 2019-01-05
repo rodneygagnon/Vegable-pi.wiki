@@ -28,6 +28,7 @@ _Please note, tests are just rudimentary and for sanity checking at this time. T
 ```
 docker-compose -f dc-pi-test.yml build
 docker-compose -f dc-pi-test.yml up
+
 docker-compose down
 ```
 
