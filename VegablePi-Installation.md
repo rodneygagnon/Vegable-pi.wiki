@@ -20,7 +20,7 @@ openssl rsa -in keytmp.pem -out server.key
 rm keytmp.pem sample-server.cert sample-server.key
 ```
 
-# Test the service
+# Build and test the service
 ## Build VegablePi test image and run it
 All tests should succeed.
 
@@ -31,7 +31,7 @@ docker-compose -f dc-pi-test.yml up
 docker-compose down
 ```
 
-# Run the service
+# Run the latest built service image
 ## Run the latest VegablePi image.
 The docker-compose file will download the latest vegable/vegable-pi image to run
 ```
