@@ -22,7 +22,7 @@ docker-compose down
 docker-compose -f dc-mac.yml build
 docker-compose -f dc-mac.yml up {-d}
 
-  ...include -d for detached mode
+  ... include -d for detached mode
 ```
 ## Shutdown VegablePi image
 ```
