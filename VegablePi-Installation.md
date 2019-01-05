@@ -32,7 +32,8 @@ docker-compose down
 ```
 
 # Run the service
-## Download and run the latest VegablePi image from docker hub.
+## Run the latest VegablePi image.
+The docker-compose file will download the latest vegable/vegable-pi image to run
 ```
 docker-compose -f dc-pi.yml up {-d}
 
