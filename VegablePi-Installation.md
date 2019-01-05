@@ -26,16 +26,16 @@ All tests should succeed.
 
 _Please note, tests are just rudimentary and for sanity checking at this time. They will be expanded to more fully guarantee that the service will operate as expected before installing a unit into a production environment._
 ```
-docker-compose -f dc-pi-test.yml build
+docker-compose -f dc-pi-build.yml build
 docker-compose -f dc-pi-test.yml up
-docker-compose down
+docker-compose -f dc-pi-test.yml down
 ```
 
 # Run the latest built service image
 ## Download and run the latest image from docker hub
 The docker-compose file will download the latest vegable/vegable-pi image to run
 ```
-docker-compose -f dc-pi.yml up {-d}
+docker-compose -f dc-pi-up.yml up {-d}
 
   ... include -d for detached mode
   ... the service will restart on boot
@@ -51,5 +51,5 @@ docker run -d --name watchtower --restart always \
 
 ## Shutdown VegablePi image
 ```
-docker-compose -f dc-pi.yml down
+docker-compose -f dc-pi-up.yml down
 ```
