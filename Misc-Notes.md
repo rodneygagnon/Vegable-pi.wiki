@@ -5,7 +5,26 @@ Because we are running in a docker container, the code can be developed and test
 
 `The instructions below are very similar to running on an actual rPi with the exception of the docker files.`
 
-# Test the service
+# Build and test the service (on rPi)
+## Build VegablePi test image and run it
+All tests should succeed.
+
+_Please note, tests are just rudimentary and for sanity checking at this time. They will be expanded to more fully guarantee that the service will operate as expected before installing a unit into a production environment._
+```
+docker-compose -f dc-pi-build.yml build
+docker-compose -f dc-pi-test.yml up
+docker-compose -f dc-pi-test.yml down
+```
+
+# Publish tested VegablePi image
+## Upload an image to the docker hub
+```
+docker tag <IMAGE ID> vegable/vegable-pi
+docker login --username=<username>
+docker push vegable/vegable-pi
+```
+
+# Test the service (on Mac)
 ## Build VegablePi test image and run it
 All tests should succeed.
 
