@@ -28,7 +28,6 @@ _Please note, tests are just rudimentary and for sanity checking at this time. T
 ```
 docker-compose -f dc-pi-test.yml build
 docker-compose -f dc-pi-test.yml up
-
 docker-compose down
 ```
 
@@ -36,8 +35,9 @@ docker-compose down
 ## Download and run the latest VegablePi image from docker hub.
 ```
 docker-compose -f dc-pi.yml up {-d}
-... include -d for detached mode
-... the service will restart on boot
+
+  ... include -d for detached mode
+  ... the service will restart on boot
 ```
 ## Shutdown VegablePi image
 ```
