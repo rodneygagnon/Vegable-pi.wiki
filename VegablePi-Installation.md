@@ -39,6 +39,15 @@ docker-compose -f dc-pi.yml up {-d}
   ... include -d for detached mode
   ... the service will restart on boot
 ```
+
+## Run Watchtower to automatically update VegablePi images from the docker hub.
+Watchtower will poll docker hub for new images ever 5 minutes (300 seconds). Use the -i <seconds> to change the poll interval
+```
+docker run -d --name watchtower --restart always \
+  -v /var/run/docker.sock:/var/run/docker.sock v2tec/watchtower \
+  vegable/vegable-pi
+```
+
 ## Shutdown VegablePi image
 ```
 docker-compose -f dc-pi.yml down
