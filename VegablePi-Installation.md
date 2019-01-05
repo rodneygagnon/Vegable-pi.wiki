@@ -31,6 +31,14 @@ docker-compose -f dc-pi-test.yml up
 docker-compose -f dc-pi-test.yml down
 ```
 
+# Publish tested VegablePi image
+## Upload an image to the docker hub
+```
+docker tag <IMAGE ID> vegable/vegable-pi
+docker login --username=<username>
+docker push vegable/vegable-pi
+```
+
 # Run the latest built service image
 ## Download and run the latest image from docker hub
 The docker-compose file will download the latest vegable/vegable-pi image to run
