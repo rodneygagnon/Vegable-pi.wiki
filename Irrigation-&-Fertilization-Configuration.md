@@ -18,5 +18,6 @@
 ### Drip Irrigation Zones
 * [(2) SW PGV-101MB Manifold 1" Barb | MS-3PGV-BARB](https://www.sprinklerwarehouse.com/Sprinklers-Valves-Manifolds-Kits-p/ms-3pgv-barb.htm)
 * [(1) Action Machine Manifold Part 1" FBT | MS-CPLG](https://www.sprinklerwarehouse.com/Action-Machine-Manifold-Fittings-p/ms-cplg.htm)
+* [(1) Action Machine Manifold Part 1-1/4" x 1" FBT x Slip | MS-125X100](https://www.sprinklerwarehouse.com/Action-Machine-Manifold-Fittings-p/ms-125x100.htm)
 
 `More info to follow`
