@@ -22,6 +22,11 @@
 1. Add `DAEMON_CONF="/etc/hostapd/hostapd.conf"` to _/etc/default/hostapd_
 1. Comment out `DHCPD_ENABLED="no"` in _/etc/default/udhcpd_
 
+## Node Installation
+1. Install Node from Nodesource
+    1. `curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -`
+    1. `sudo apt-get install -y nodejs`
+
 ## Docker Installation
 1. Install and configure Docker as non-root user
     1. `curl -fsSL get.docker.com -o get-docker.sh && sh get-docker.sh`
