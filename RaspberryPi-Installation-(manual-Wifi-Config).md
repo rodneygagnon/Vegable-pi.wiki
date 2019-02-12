@@ -6,7 +6,7 @@
 1. Use Disk Utility to reformat 64gb and higher Micro SD cards to MSDOS FAT32
 1. Use [Etcher](https://www.balena.io/etcher/) to flash the image onto the Micro SD card
 1. Connect the RaspberryPi to a monitor and keyboard and login using default username and password _(user:pi, password:raspberry)_
-1. run `raspi-config` to
+1. run `sudo raspi-config` to
     1. change default password
     1. set hostname
     1. set timezone
