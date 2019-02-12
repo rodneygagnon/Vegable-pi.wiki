@@ -29,7 +29,7 @@ network={
 
 ## Services Installation
 1. Update packages: `sudo apt-get update` && `sudo apt-get upgrade`
-1. Install Netatalk to share files with MacOS: `sudo apt-get netatalk`
+1. Install Netatalk to share files with MacOS: `sudo apt-get install netatalk`
 
 ## Docker Installation
 1. Install and configure Docker as non-root user
