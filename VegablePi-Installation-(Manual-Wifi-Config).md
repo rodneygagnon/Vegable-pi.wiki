@@ -2,6 +2,8 @@
 ## Install git and clone the repo
 ```
 sudo apt-get install git
+mkdir ~/vegable
+cd ~/vegable
 git clone https://github.com/rodneygagnon/Vegable-pi.git
 ```
 
