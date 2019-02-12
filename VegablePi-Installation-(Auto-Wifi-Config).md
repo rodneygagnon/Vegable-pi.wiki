@@ -20,6 +20,11 @@ Copy the hostapd and udhcp configuration files
 1. Set default user/email/password & Add MapBox and DarkSky Keys in `./config/config.js`
 1. Set TZ in .env. Currently, `TZ='America/Los_Angeles'`
 
+# Run the Wifi AP Service
+1. `cd ~vegable/Vegable-wifi-pi`
+1. `npm install`
+1. `sudo node app.js`
+
 # Run the latest built service image
 ## Download and run the latest image from docker hub
 The docker-compose file will download the latest vegable/vegable-pi image to run
