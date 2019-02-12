@@ -4,6 +4,6 @@
 ## Software
 1. [RaspberryPi Installation (manual Wifi)](https://github.com/rodneygagnon/Vegable-pi/wiki/RaspberryPi-Installation-(Manual-Wifi-Config))
 1. [RaspberryPi Installation (auto Wifi)](https://github.com/rodneygagnon/Vegable-pi/wiki/Raspberry-Pi-Installation-(Auto-Wifi-Config))
-1. [VegablePi Installation](https://github.com/rodneygagnon/Vegable-pi/wiki/VegablePi-Installation)
+1. [VegablePi Installation (manual Wifi)](https://github.com/rodneygagnon/Vegable-pi/wiki/VegablePi-Installation-(manual-Wifi))
 ## Development
 1. [Misc Notes](https://github.com/rodneygagnon/Vegable-pi/wiki/Misc-Notes)
