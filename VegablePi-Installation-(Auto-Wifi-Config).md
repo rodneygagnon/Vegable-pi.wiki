@@ -7,6 +7,9 @@ cd ~/vegable
 git clone https://github.com/rodneygagnon/Vegable-pi.git
 git clone https://github.com/rodneygagnon/Vegable-wifi-pi.git
 ```
+# Configure the Wifi AP service
+1. `sudo cp ~/vegable/Vegable-wifi-pi/config/hostapd.conf /etc/hostapd/hostapd.conf`
+1. `sudo cp ~/vegable/Vegable-wifi-pi/config/udhcpd.conf /etc/udhcp.conf`
 
 # Configure the service
 ### Set default user and get/set api keys
