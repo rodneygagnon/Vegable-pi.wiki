@@ -18,6 +18,10 @@
 1. Install and disable Hostapd to create Wifi Access Point: `sudo apt-get install hostapd && sudo systemctl disable hostapd`
 1. Install and disable Udhcpd to provide DHCP: `sudo apt-get install udhcpd && sudo systemctl disable udhcpd`
 
+## Services Configuration
+1. Add `DAEMON_CONF="/etc/hostapd/hostapd.conf"` to _/etc/default/hostapd_
+1. Comment out `DHCPD_ENABLED="no"` in _/etc/default/udhcpd_
+
 ## Docker Installation
 1. Install and configure Docker as non-root user
     1. `curl -fsSL get.docker.com -o get-docker.sh && sh get-docker.sh`
